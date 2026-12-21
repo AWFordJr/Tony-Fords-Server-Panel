@@ -24,6 +24,14 @@ Now open your browser and go to:
 http://localhost:8090
 ```
 
+**"Address already in use"?** Another program on your computer is already using 8090. Pick a different number for your side only, for example 8091:
+
+```bash
+ssh -L 8091:127.0.0.1:8090 root@YOUR-SERVER-IP
+```
+
+and go to `http://localhost:8091` instead. Nothing changes on the server.
+
 > **Tip for Windows:** make a small `.bat` file on your desktop with that one `ssh` line in it. Double-click it, then open the browser. That's your "panel" button.
 
 ## Step 2: Make your account
@@ -71,7 +79,9 @@ Press **I saved them, go to my panel**. You're in.
 
 ## Bigger text
 
-The **A A A A** buttons at the top right of every page change the text size. The panel remembers your choice, and it follows your device's light or dark setting by itself. It also works on a phone:
+The **A A A A** buttons at the top right of every page change the text size. The panel remembers your choice, and it follows your device's light or dark setting by itself.
+
+The pages also fit a phone screen. The SSH tunnel is a computer thing, though: to use the panel from a phone, give it its own HTTPS address and put Cloudflare Access in front of it ([guide 4](4-DOMAINS-AND-HTTPS.md#give-the-panel-its-own-address-optional)), then open that address in your phone's browser.
 
 <p align="center"><img src="screenshots/19-phone-sign-in.png" alt="Sign in on a phone" width="30%"></p>
 

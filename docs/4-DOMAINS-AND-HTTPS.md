@@ -19,6 +19,8 @@ The **Domains & HTTPS** page shows your server's address in the "Before you star
 
 **On Cloudflare:** keep the cloud **grey ("DNS only")** for now. The padlock is made faster and more reliably that way. You can turn it orange in Step 4.
 
+**IPv6 (AAAA records):** if your host gave the server an IPv6 address too, you can add an **AAAA** record with it for `@` and `www`. If your domain already has an old AAAA record pointing somewhere else, **delete it**. A wrong AAAA record is a common reason the padlock won't come.
+
 DNS changes can take a few minutes (sometimes up to an hour) to spread.
 
 ## Step 2: Tell the panel

@@ -4,7 +4,7 @@
 
 The menu on the left has the same pages on every screen. Big actions always show a **"Before you do this"** box first that says what will change and whether you can undo it. Nothing happens until you press the button in that box.
 
-* [Home](#home) · [Forums](#forums) · [Apps](#apps) · [Domains & HTTPS](#domains--https) · [Security](#security) · [Undo changes](#undo-changes)
+* [Home](#home) · [Forums](#forums) · [Apps](#apps) · [Domains and HTTPS](#domains-and-https) · [Security](#security) · [Undo changes](#undo-changes)
 * [Updates](#updates) · [Files](#files) · [Backups](#backups) · [R2 Storage](#r2-storage) · [Logs](#logs) · [My Account](#my-account)
 
 ---
@@ -42,7 +42,7 @@ Apps you install with one button. Python Forums is the first; more arrive with p
 
 Every app keeps its data in **SQLite**: one file, no database server to run or secure. **Remove** never deletes anything: it makes a backup and sets the folder aside. Making your own app: [APP-GUIDE.md](../APP-GUIDE.md).
 
-## Domains & HTTPS
+## Domains and HTTPS
 
 <img src="screenshots/07-domains-https.png" alt="Domains and HTTPS page" width="85%">
 

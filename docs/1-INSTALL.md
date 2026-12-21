@@ -47,7 +47,25 @@ Test it: `ssh root@YOUR-SERVER-IP` should now log in without asking for the serv
 
 ## Step 3: Copy the panel to the server
 
-Download **TonyFordServerPanel-1.3.0.zip** from the [Releases page](https://github.com/AWFordJr/Tony-Fords-Server-Panel/releases/latest). Then, in the folder where you saved it:
+Download **TonyFordServerPanel-1.3.0.zip** from the [Releases page](https://github.com/AWFordJr/Tony-Fords-Server-Panel/releases/latest). Your browser most likely saved it in your **Downloads** folder. Go there in PowerShell or Terminal:
+
+**Windows (PowerShell):**
+```powershell
+cd $HOME\Downloads
+```
+
+**Mac or Linux:**
+```bash
+cd ~/Downloads
+```
+
+**Optional: check the download is exactly right.** The Releases page has a file called `TonyFordServerPanel-1.3.0.zip.sha256` with a long code in it. Make the same code from your download and compare:
+
+* Windows: `Get-FileHash .\TonyFordServerPanel-1.3.0.zip` (compare the Hash line; capital or small letters don't matter)
+* Mac: `shasum -a 256 TonyFordServerPanel-1.3.0.zip`
+* Linux: `sha256sum TonyFordServerPanel-1.3.0.zip`
+
+If the codes match, the file is exactly the one that was released. Now copy it to the server:
 
 ```bash
 scp TonyFordServerPanel-1.3.0.zip root@YOUR-SERVER-IP:/root/
@@ -104,6 +122,10 @@ When it finishes you'll see something like this:
 | `--harden-ssh` | Turns off SSH password logins (keys only). It checks first and skips this if no SSH key is set up, so you can't lock yourself out. Recommended once Step 2 works. |
 
 Running the installer again later is safe: it updates the panel and keeps every setting and site.
+
+### Some hosts have a second firewall
+
+The panel's firewall runs on the server itself. Some hosting companies also have their own firewall in their control page, in front of the server. If yours does, make sure it lets in **SSH (22)**, **web (80)** and **HTTPS (443)**, or websites and the free padlock won't work.
 
 ## Updating to a newer version later
 
