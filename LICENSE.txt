@@ -1,0 +1,31 @@
+Tony Ford's Server Panel - Freeware License
+Copyright (c) 2026 Anthony W. Ford, Jr. (Tony Ford) & AI Team (TonyFord.us). All rights reserved.
+
+This software is free. It is not open source.
+
+YOU MAY
+  * Use it for free, on as many servers as you like, for personal or business use.
+  * Share exact, unchanged copies for free, as long as this license file and the
+    "By Anthony W. Ford, Jr. (Tony Ford) & AI Team" credit stay with it.
+  * Change your own copy to suit your own server.
+
+YOU MAY NOT
+  * Sell it, rent it, or charge money for it or for downloading it, alone or bundled.
+  * Share changed copies, or publish parts of it as your own work, without
+    Tony Ford's written permission.
+  * Remove or change the "By Anthony W. Ford, Jr. (Tony Ford) & AI Team" credit or this license.
+
+NO WARRANTY
+  This software is given "as is", without any warranty. Tony Ford is not
+  responsible for any loss or damage from using it. Keep your own backups.
+
+OTHER PEOPLE'S SOFTWARE
+  The installer downloads these separate libraries from PyPI. They are not part of
+  this software and keep their own licenses:
+    Flask, Werkzeug, Jinja2, MarkupSafe, itsdangerous, click, blinker (BSD / MIT),
+    Waitress (Zope Public License 2.1), segno (BSD).
+  The installer also installs these separate programs from Ubuntu. They run on their
+  own and keep their own licenses: Caddy (Apache 2.0), ufw, fail2ban, vnStat,
+  unattended-upgrades (GPL). None of their code is copied into this software.
+
+Questions or permission requests: see TonyFord.us

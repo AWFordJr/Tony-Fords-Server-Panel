@@ -1,0 +1,24 @@
+{
+  "id": "pythonforums",
+  "name": "Python Forums",
+  "version": "0.4.2",
+  "by": "Anthony W. Ford, Jr. (Tony Ford) & AI Team",
+  "description": "Tony Ford's free forums: boards with subcategories, themes, Forum Builder, Downloads and Tools pages, optional AI helper. Uses SQLite.",
+  "icon": "forums",
+  "package": "PythonForums-0.4.2-source.zip",
+  "entry": "forums.py",
+  "args": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "{port}",
+    "--https-cookies"
+  ],
+  "requirements": "requirements.txt",
+  "data": "data",
+  "port": 8080,
+  "max_upload": "110MB",
+  "database": "sqlite",
+  "sqlite_proxy_setting": true,
+  "first_run_note": "The forums ask for their install code the first time. It's in Files > data > setup-token.txt."
+}
